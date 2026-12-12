@@ -16,21 +16,10 @@ body {
   background-size: cover;
 }
 
-body.index {
+body {
   background-image: url("../images/background.gif");
 }
-body.auth {
-  background-image: url("../images/background.gif");
-}
-body.naruto {
-  background-image: url("../images/background.gif");
-}
-body.sasuke {
-  background-image: url("../images/background.gif");
-}
-body.sakura {
-  background-image: url("../images/background.gif");
-}
+
 .header nav {
   display: flex;
   justify-content: center;
@@ -63,7 +52,20 @@ td {
   margin-right: auto;
   border-collapse: collapse;
 }
-
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  margin-left: 30px; /* Отступ кнопки от левого края */
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid #888888;
+  border-radius: 8px;
+  background-color: transparent;
+  color: inherit;
+  margin-left: auto;
+}
 .footer {
   margin-top: auto;
   padding: 16px;
@@ -88,7 +90,9 @@ td {
   font-size: 18px;
   margin-top: 10px;
 }
-button {
+.login-button,
+.password-button,
+.anime-btn {
   font-size: 16px;
   cursor: pointer;
   background-color: #a66b2e;

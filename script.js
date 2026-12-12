@@ -3,6 +3,9 @@ const loginInput = document.querySelector("#login");
 const passwordInput = document.querySelector("#password");
 const message = document.querySelector("#auth-message");
 const passwordButton = document.querySelector("#password-button");
+const themeButton = document.querySelector(".theme-btn");
+const body = document.querySelector("body");
+let isNight = false;
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -16,7 +19,6 @@ form.addEventListener("submit", (event) => {
   }
 
   if (login === "admin" && password === "24526") {
-    sessionStorage.setItem("loggedIn", "true");
     window.location.href = "./main.html";
     return;
   }
@@ -28,5 +30,14 @@ passwordButton.addEventListener("click", () => {
     passwordInput.type = "text";
   } else {
     passwordInput.type = "password";
+  }
+});
+themeButton.addEventListener("click", () => {
+  isNight = !isNight;
+
+  if (isNight) {
+    body.style.backgroundImage = 'url("./images/background-night.gif")';
+  } else {
+    body.style.backgroundImage = 'url("./images/background.gif")';
   }
 });
