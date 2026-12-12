@@ -45,7 +45,7 @@ body.sakura {
 
 .header nav a {
   font-size: 18px;
-  color: rgb(255, 136, 0);
+  color: #a66b2e;
 }
 
 ul {
@@ -56,7 +56,7 @@ ul {
 table,
 th,
 td {
-  border: 2px solid rgb(255, 136, 0);
+  border: 2px solid #a66b2e;
   width: auto;
   text-align: center;
   margin-left: auto;
@@ -75,7 +75,7 @@ td {
   align-items: center;
   margin-left: auto;
   margin-right: auto;
-  border: 2px solid rgb(255, 136, 0);
+  border: 2px solid #a66b2e;
   margin-top: 50px;
   padding: 20px;
   max-width: 400px;
@@ -84,14 +84,14 @@ td {
   height: 100vh;
 }
 #auth-message {
-  color: rgb(255, 1, 1);
+  color: #2e1a05;
   font-size: 18px;
   margin-top: 10px;
 }
 button {
   font-size: 16px;
   cursor: pointer;
-  background-color: rgb(255, 136, 0);
+  background-color: #a66b2e;
   color: white;
   margin-bottom: 2px;
   border-radius: 4px;

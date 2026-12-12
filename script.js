@@ -16,7 +16,8 @@ form.addEventListener("submit", (event) => {
   }
 
   if (login === "admin" && password === "24526") {
-    window.location.href = "./index.html";
+    sessionStorage.setItem("loggedIn", "true");
+    window.location.href = "./main.html";
     return;
   }
 

@@ -4,6 +4,11 @@
     <meta charset="UTF-8" />
     <link rel="stylesheet" href="./style/style.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      if (sessionStorage.getItem("loggedIn") !== "true") {
+        window.location.replace("./index.html");
+      }
+    </script>
     <title>Саске</title>
   </head>
 
@@ -11,11 +16,11 @@
     <div class="header">
       <h1>Коноха / Команда 7</h1>
       <nav>
-        <a href="./index.html">Главная</a>
+        <a href="./main.html">Главная</a>
         <a href="./naruto.html">Наруто</a>
         <a href="./sakura.html">Сакура</a>
         <a href="./sasuke.html">Саске</a>
-        <a href="./auth.html">Авторизация</a>
+        <a href="./index.html">Авторизация</a>
         <a href="./anime.html">Аниме</a>
       </nav>
      
