@@ -72,39 +72,3 @@ td {
   padding: 16px;
   text-align: center;
 }
-.auth-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-left: auto;
-  margin-right: auto;
-  border: 2px solid #a66b2e;
-  margin-top: 50px;
-  padding: 20px;
-  max-width: 400px;
-  max-height: 150px;
-  margin-bottom: 50px;
-  height: 100vh;
-}
-#auth-message {
-  color: #2e1a05;
-  font-size: 18px;
-  margin-top: 10px;
-}
-.login-button,
-.password-button,
-.anime-btn {
-  font-size: 16px;
-  cursor: pointer;
-  background-color: #a66b2e;
-  color: white;
-  margin-bottom: 2px;
-  border-radius: 4px;
-  margin-top: 5px;
-}
-.password-container,
-.input-container {
-  margin-bottom: 2px;
-  border-radius: 4px;
-  margin-top: 5px;
-}

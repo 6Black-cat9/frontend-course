@@ -1,0 +1,108 @@
+#auth-form {
+  --orange: #ff8a45;
+  --text: #000000;
+
+  box-sizing: border-box;
+  width: min(420px, calc(100% - 24px));
+  margin: 48px auto;
+  padding: clamp(20px, 6vw, 32px);
+
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(145deg, #f9a51d, #4c0b0bcd 80%);
+  border: 1px solid #80513e;
+  border-top: 3px solid var(--orange);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px #f92020cd;
+}
+
+#auth-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#auth-form .input-container,
+#auth-form .password-container {
+  display: flex;
+  min-height: 48px;
+  margin-bottom: 16px;
+  background: #ffd883f2;
+  border: 1px solid #645160;
+  border-radius: 9px;
+}
+
+#auth-form .input-container:focus-within,
+#auth-form .password-container:focus-within {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px #f6630e8f;
+}
+
+#auth-form input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  color: var(--text);
+  font: inherit;
+  caret-color: var(--orange);
+  background: transparent;
+  border: 0;
+  border-radius: inherit;
+  outline: none;
+}
+
+#auth-form .password-button {
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#auth-form .password-button img {
+  display: block;
+  width: auto;
+  height: 32px;
+}
+
+#auth-form .password-button:hover {
+  background: #ff0000ce;
+}
+
+#auth-form .login-button {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  color: #251109;
+  font: inherit;
+  font-weight: 800;
+  background: linear-gradient(110deg, #ffa65f, #ff7939);
+  border: 0;
+  border-radius: 9px;
+  box-shadow: 0 5px 18px #ff79393b;
+  cursor: pointer;
+}
+
+#auth-form .login-button:hover {
+  background: #ffad73;
+}
+
+#auth-form button:focus-visible {
+  outline: 2px solid #ffc69c;
+  outline-offset: 3px;
+}
+
+#auth-form #auth-message {
+  margin: 0;
+  color: #ffc69c;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+#auth-form #auth-message:not(:empty) {
+  margin-top: 12px;
+}
