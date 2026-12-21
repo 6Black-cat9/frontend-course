@@ -2,71 +2,79 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="./style/style.css" />
-    <link rel="stylesheet" href="./style/anime.css" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>anime</title>
-    <script src="./script/anime.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./tailanime.js.js" defer></script>
+    <title>tailwind</title>
     <script src="./script/background.js" defer></script>
-    <script>
-      if (sessionStorage.getItem("loggedIn") !== "true") {
-        window.location.replace("./index.html");
-      }
-    </script>
+    <link rel="stylesheet" href="./style/tailanime.css" />
   </head>
 
-  <body class="index">
-    <div class="header">
-      <h1>Коноха / Команда 7</h1>
-      <button type="button" class="theme-btn">🌙/☀️</button>
-
-      <nav>
-        <a href="./main.html">Главная</a>
-        <a href="./naruto.html">Наруто</a>
-        <a href="./sakura.html">Сакура</a>
-        <a href="./sasuke.html">Саске</a>
-
-        <a href="./anime.html">Аниме</a>
-      </nav>
-    </div>
-    <div class="anime-content">
-      <h2>Аниме</h2>
-      <p>
-        <strong>Наруто</strong> — японская манга, созданная Масаси Кисимото.
-        История повествует о приключениях Наруто Узумаки, молодого ниндзя,
-        который ищет признания от своих сверстников и мечтает стать Хокаге,
-        лидером своей деревни.
-      </p>
-      <iframe
-        width="943"
-        height="539"
-        src="https://www.youtube.com/embed/sDruogVbfRg"
-        frameborder="0"
-        allow="
-          accelerometer;
-          autoplay;
-          clipboard-write;
-          encrypted-media;
-          gyroscope;
-          picture-in-picture;
-          web-share;
-        "
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
+  <body
+    class="bg-[url('./images/background.gif')] bg-cover bg-center bg-no-repeat min-h-screen"
+  >
+    <nav class="flex justify-center space-x-4 mt-5">
+      <a
+        href="./main.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
       >
-      </iframe>
-      <div class="buttons">
-        <button onclick="changeVideo('sDruogVbfRg')" class="anime-btn">
-          Наруто
-        </button>
+        Главная
+      </a>
+      <a
+        href="./naruto.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Наруто
+      </a>
+      <a
+        href="./sakura.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Сакура
+      </a>
+      <a
+        href="./sasuke.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Саске
+      </a>
+      <a
+        href="./anime.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Аниме
+      </a>
+      <button
+        type="button"
+        class="theme-btn hover:bg-gray-600 text-white font-bold py-2 px-4 rounded"
+      >
+        🌙/☀️
+      </button>
+    </nav>
+    <div id="naruto-s01" class="naruto-season flex flex-row gap-5 mt-10 mx-5">
+      <div
+        class="season-info basis-1/3 bg-orange-400 p-5 rounded-xl text-white transition-colors duration-500"
+      >
+        <h2 class="text-3xl font-bold">Аниме Наруто Ураганные хроники</h2>
+        <p class="mt-4">
+          <strong>Наруто</strong> — японская манга, созданная Масаси Кисимото.
+          История повествует о приключениях Наруто Узумаки, молодого ниндзя,
+          который ищет признания от своих сверстников и мечтает стать Хокаге,
+          лидером своей деревни.
+        </p>
+      </div>
 
-        <button onclick="changeVideo('Z8wVlViHYSg')" class="anime-btn">
-          Начало после конца 1 сезон
-        </button>
-
-        <button onclick="changeVideo('Dbl0Eq3KQoc')" class="anime-btn">
-          Начало после конца 2 сезон
-        </button>
+      <div class="season-player basis-2/3">
+        <iframe
+          src="//kodikplayer.com/serial/39719/41d91a6dc39957f0b481a2466179dcc1/720p"
+          width="100%"
+          height="500px"
+          frameborder="0"
+          title="Аниме Наруто Ураганные хроники"
+          allowfullscreen=""
+          allow="autoplay *; fullscreen *"
+        ></iframe>
       </div>
     </div>
   </body>
