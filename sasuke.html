@@ -2,7 +2,9 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="./style/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./tailanime.js.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
       if (sessionStorage.getItem("loggedIn") !== "true") {
@@ -13,23 +15,60 @@
     <title>Саске</title>
   </head>
 
-  <body class="sasuke">
-    <div class="header">
-      <h1>Коноха / Команда 7</h1>
-      <button type="button" class="theme-btn">🌙/☀️</button>
-      <nav>
-        <a href="./main.html">Главная</a>
-        <a href="./naruto.html">Наруто</a>
-        <a href="./sakura.html">Сакура</a>
-        <a href="./sasuke.html">Саске</a>
-        
-        <a href="./anime.html">Аниме</a>
-      </nav>
-     
-    </div>
-    
-    <main class="main-content">
-      <h2><img src="images/sasuke.png" height="100" alt="Саске" /> Саске</h2>
+  <body
+    class="bg-[url('./images/background.gif')] bg-cover bg-center bg-no-repeat min-h-screen"
+  >
+    <nav class="flex justify-center space-x-4 mt-5">
+      <a
+        href="./main.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Главная
+      </a>
+      <a
+        href="./naruto.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Наруто
+      </a>
+      <a
+        href="./sakura.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Сакура
+      </a>
+      <a
+        href="./sasuke.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Саске
+      </a>
+      <a
+        href="./anime.html"
+        class="font-medium rounded-lg px-3 py-2 text-orange-500 hover:bg-gray-100 hover:text-gray-900"
+      >
+        Аниме
+      </a>
+      <button
+        type="button"
+        class="theme-btn hover:bg-gray-600 text-white font-bold py-2 px-4 rounded"
+      >
+        🌙/☀️
+      </button>
+    </nav>
+
+    <div
+      class="main-content bg-orange-400 flex flex-col gap-5 mt-10 mx-5 p-5 rounded-xl text-white transition-colors duration-500"
+    >
+      <h2>
+        <img
+          class="rounded-full w-50 h-50 border-4 border-white"
+          src="images/sasuke.png"
+          height="100"
+          alt="Саске"
+        />
+        Саске
+      </h2>
       <p><strong>Тактик команды</strong></p>
       <p>
         <em>Создаю теневые клоны и координирую их действия.</em>
@@ -40,7 +79,7 @@
         <li>Шаринган</li>
         <li>Чидори</li>
       </ul>
-      <table>
+      <table class="table-auto border-collapse border-2 border-gray-800">
         <caption>
           <strong>Применение навыков</strong>
         </caption>
@@ -59,14 +98,22 @@
           <td>Концентрирует чакру молнии в руке.</td>
         </tr>
       </table>
-      </div>
+    </div>
 
-    <footer class="footer">
+    <footer class="footer flex justify-center space-x-4 mt-5">
       <a href="http://wa.me/+77086162384"
-        ><img src="images/whatsapp.png" height="40" alt="WhatsApp"
+        ><img
+          class="rounded-full w-25 h-25"
+          src="images/whatsapp.png"
+          height="40"
+          alt="WhatsApp"
       /></a>
       <a href="http://t.me/Alm404"
-        ><img src="images/tg.png" height="40" alt="Telegram"
+        ><img
+          class="rounded-full w-25 h-25"
+          src="images/tg.png"
+          height="40"
+          alt="Telegram"
       /></a>
     </footer>
   </body>

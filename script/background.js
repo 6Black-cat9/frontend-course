@@ -1,7 +1,7 @@
 const themeButton = document.querySelector(".theme-btn");
 const body = document.querySelector("body");
 const seasonInfo = document.querySelector(".season-info");
-
+const mainContent = document.querySelector(".main-content");
 let isNight = localStorage.getItem("background-theme") === "night";
 
 function applyTheme() {
